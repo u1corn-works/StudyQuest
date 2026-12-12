@@ -1,6 +1,6 @@
 # StudyQuest - 勉強クエスト
 
-**▶ 今すぐ遊ぶ: https://u1corn-works.github.io/StudyQuest/**
+**▶ 今すぐ遊ぶ: https://u1corn-works.com/StudyQuest/**
 
 勉強をゲーム化するRPG風学習PWA。4択クイズに答えてXP・コイン・宝箱を集め、レベルと称号を上げていく。
 インストール不要でブラウザからそのまま遊べ、スマホでは「ホーム画面に追加」でアプリとしても使える（オフライン対応）。
